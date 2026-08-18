@@ -1,0 +1,138 @@
+.page2 {
+    background-color: rgb(244, 240, 238);
+    display: flex;
+}
+
+.sub-hero {
+    /* background-color: lightslategray; */
+    flex: 1;
+}
+
+.subhero-head {
+    background-color: rgb(241, 242, 242);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 13%;
+    gap: 4%;
+    padding-left: 5%;
+    color: rgb(93, 91, 91);
+}
+
+.subhero-head div:nth-child(1) {
+    display: flex;
+    align-items: center;
+    font-size: 1.3vmax;
+    width: 15%;
+    /* background-color: blue; */
+    justify-content: space-around;
+
+}
+
+.subhero-head i {
+    font-size: 2vmax;
+}
+
+.subhero-head div:nth-child(2) {
+    /* background-color: blue; */
+    width: 15%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1.3vmax;
+}
+
+.sub-hero div:nth-child(3) {
+    /* background-color: blue; */
+    width: 10%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    font-size: 1.3vmax;
+}
+
+.cards {
+    /* background-color: orange; */
+    height: 100%;
+    width: 100%;
+    padding: 1% 3% 1% 3%;
+    display: flex;
+    justify-content: space-around;
+    /* gap: 5%; */
+    /* flex-wrap: wrap; */
+}
+
+.card-1 {
+    /* background-color: lightcoral; */
+    width: 25%;
+    height: 95%;
+    display: flex;
+    flex-direction: column;
+    /* flex: 1; */
+}
+
+.card-main {
+    width: 100%;
+    height: 60%;
+    display: flex;
+    padding: 5%;
+    gap: 5%;
+}
+
+.card-img1,
+.card-img2 {
+    background-color: lightseagreen;
+    width: 50%;
+    height: 100%;
+    border-radius: 20px;
+}
+
+.card-img1 {
+    background-image: url(../assets/water\ repeledited-image-1787036058.png);
+    border: 3px solid var(--primary-color);
+}
+
+.card-img2 {
+    background-image: url(../assets/puffed-edited-image-17870378454545452.png);
+    border: 3px solid var(--primary-color);
+    background-position: right;
+}
+
+.card-img-text {
+    /* background-color: lightsteelblue; */
+    width: 50%;
+    height: 100%;
+}
+
+.card-img-text h3 {
+    font-size: 1.3vmax;
+    text-transform: uppercase;
+    padding: 5% 2% 1% 5%;
+}
+
+.card-img-text p {
+    font-size: 1vmax;
+    padding: 5%;
+}
+
+.cardtext {
+    display: flex;
+    /* background-color: lightgreen; */
+    align-items: center;
+    justify-content: center;
+    gap: 5%;
+    height: 25%;
+}
+
+.cardtext i {
+    font-size: 2.5vmax;
+}
+
+.cardtext-text {
+    /* background-color: lightpink; */
+    width: 70%;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    row-gap: 8%;
+}

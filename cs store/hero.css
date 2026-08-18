@@ -1,0 +1,25 @@
+.hero {
+    /* background-color: lightseagreen; */
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+
+.hero-left {
+    background-color: lightgreen;
+    height: 100%;
+    width: 30%;
+}
+
+.hero-mid {
+    background-color: rgb(101, 129, 164);
+    height: 100%;
+    width: 45%;
+}
+
+.hero-right {
+    background-color: lightsalmon;
+    height: 100%;
+    width: 25%;
+}
+

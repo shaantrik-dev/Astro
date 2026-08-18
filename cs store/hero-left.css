@@ -1,0 +1,107 @@
+.head1 {
+    /* background-color: lightgrey; */
+    height: 40%;
+}
+
+.desp {
+    /* background-color: lightslategray; */
+    height: 45%;
+    padding-left: 10%;
+}
+
+.btm-details {
+    /* background-color: lightpink; */
+    height: 15%;
+    padding-left: 10%;
+    text-transform: uppercase;
+}
+
+.title{
+    font-size: 3.5vmax;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.title b {
+    color: rgb(241, 106, 57);
+}
+
+.new{
+    font-size: 1vmax;
+    font-weight: 600;
+    color: var(--primary-color);
+}
+.price {
+    font-size: 2vmax;
+    font-weight: 600;
+}
+@media (min-width: 1300px) {
+    .price{
+        display: none;
+    }
+}
+.head1{
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    /* align-items: center; */
+    letter-spacing: 3%;
+    padding-left: 10%;
+}
+
+.des-head{
+    font-size: 1.4vmax;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.desp{
+    padding-right: 5%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5%;
+    overflow: scroll;
+    scrollbar-width: none;
+}
+.des-text{
+    font-size: 1vmax;
+}
+.des-readmore summary{
+    font-size: 1vmax;
+    text-transform: uppercase;
+    font-weight: 600;
+    display: flex;
+    gap: 5%;
+    align-items: center;
+}
+.des-readmore summary i{
+    font-size: 1.3vmax;
+    color: var(--primary-color);
+}
+
+.btm-details {
+    font-size: 1.3vmax;
+    font-weight: 500;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.btm-details i {
+    font-size: 1.6vmax ;
+    color: var(--primary-color);
+}
+
+.btm-details div:nth-child(1) {
+    display: flex;
+    gap: 18%;
+}
+.btm-details div:nth-child(2) {
+    display: flex;
+    gap: 10%;
+}
+
+.hero-left{
+    background-color: white;
+}

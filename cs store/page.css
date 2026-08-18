@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Stack+Sans+Text:wght@200..700&family=Voces&display=swap');
+
+* {
+     margin: 0;
+     padding: 0;
+     box-sizing: border-box;
+}
+
+html,
+body {
+     width: 100%;
+     min-height: 100dvh;
+     background-color: rgb(247, 247, 248);
+     color: white;
+     font-family: 'Roboto';
+}
+
+:root {
+     --primary-color : rgb(241, 106, 57);
+}
+
+.page1 {
+     height: 100dvh;
+     width: 100%;
+     background-color: red;
+     color: black;
+}
+
+nav {
+     width: 100%;
+     height: 13dvh;
+     background-color: rgb(255, 255, 255);
+}
+main{
+     width: 100%;
+     height: 87dvh;
+     background-color: lightblue;
+}
+.page2{
+     width: 100%;
+     min-height: 50dvh;
+     background-color: rgb(240, 128, 128);
+}

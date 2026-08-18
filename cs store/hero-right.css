@@ -1,0 +1,217 @@
+.hero-right {
+    background-color: rgb(236, 239, 240);
+    display: flex;
+    flex-direction: column;
+    /* padding-top: 5%; */
+    justify-content: space-between;
+    padding-right: 3%;
+}
+
+.size {
+    background-color: rgb(235, 229, 229);
+    height: 23%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+}
+
+.colors {
+    /* background-color: lightsalmon; */
+    height: 50%;
+    display: flex;
+    flex-direction: column;
+}
+
+.prs {
+    background-color: lightseagreen;
+    height: 20%;
+}
+
+.size-head {
+    font-size: 1.6vmax;
+    text-transform: uppercase;
+    font-weight: 600;
+    text-align: center;
+}
+
+.size-bar {
+    /* background-color: lightgreen; */
+    display: flex;
+    justify-content: center;
+    gap: 10%;
+    height: 40%;
+    align-items: center;
+}
+
+.size-bar div {
+    /* background-color: lightpink ; */
+    box-shadow: 3px 3px 5px 1.2px rgb(117, 117, 117);
+    height: 70%;
+    aspect-ratio: 1/1;
+    border-radius: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3vmax;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.size-bar div:active {
+    color: white;
+    background-color: var(--primary-color);
+}
+
+.size-bar div:hover {
+    /* color: white; */
+    border: 3px solid var(--primary-color);
+}
+
+.size-guide {
+    /* background-color: lightslategray; */
+    font-size: 1.2vmax;
+    text-transform: uppercase;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 1%;
+    font-weight: 500;
+    display: flex;
+    justify-content: center;
+    gap: 5%;
+}
+
+.size-guide i {
+    font-size: 1.5vmax;
+    font-weight: 600;
+    color: var(--primary-color);
+
+}
+
+.color-head {
+    font-size: 2vmax;
+    text-transform: uppercase;
+    padding: 1%;
+    text-align: center;
+    font-weight: 500;
+}
+
+.color-cards {
+    /* background-color: lightcoral; */
+    flex: 1;
+    display: flex;
+    row-gap: 3%;
+    column-gap: 7%;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+.color-cards div {
+    /* background-color: aqua; */
+    /* border: 2px solid black; */
+    width: 34%;
+    height: 45%;
+}
+
+.color-card div {
+    /* background-color: purple; */
+    width: 100%;
+    height: 80%;
+    border-radius: 10%;
+}
+
+.color-card {
+    perspective: 1000px;
+}
+
+.color-card div:hover {
+    cursor: pointer;
+    border: 3px solid var(--primary-color);
+
+}
+
+.clr-card1 {
+    background-image: url(../assets/edited-image-1787036058.png);
+    background-repeat: no-repeat;
+    background-size: contain;
+    background-position: center;
+}
+
+.clr-card2 {
+    background-image: url(../assets/edited-image-1787037862.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.clr-card3 {
+    background-image: url(../assets/edited-image-1787038170.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.clr-card4 {
+    background-image: url(../assets/edited-image-1787038537.png);
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.color-card p {
+    text-align: center;
+    text-transform: uppercase;
+    padding: 3%;
+}
+
+.wishlist {
+    background-color: rgb(240, 238, 235);
+    height: 40%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2vmax;
+    text-transform: uppercase;
+    gap: 5%;
+}
+
+.cart {
+    background-color: rgb(237, 233, 240);
+    height: 60%;
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+}
+
+.cart-btn {
+    background-color: var(--primary-color);
+    width: 80%;
+    height: 70%;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 1.3vmax;
+    gap: 10%;
+    border: none;
+    font-weight: 600;
+    color: white;
+    text-transform: uppercase;
+    transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+.cart-btn:hover {
+    background-color: white;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    cursor: pointer;
+}
+
+.cart-btn:active {
+    transform: scale(0.8);
+}

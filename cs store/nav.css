@@ -1,0 +1,75 @@
+nav {
+    display: flex;
+    /* padding-left: 2vw; */
+}
+
+.nav-left{
+    font-size: 2vmax;
+    text-transform: uppercase;
+    font-weight: 500;
+    color: black;
+    letter-spacing: -5%;
+    display: flex;
+    gap: 2%;
+    width: 12%;
+    justify-content: center;
+    align-items: center;
+}
+
+.nav-left span{
+    color: orangered;
+    font-size: 2vmax;
+}
+.nav-mid{
+    display: flex;
+    color: rgb(88, 88, 88);
+    text-transform: uppercase;
+    font-size: 1.2vmax;
+    /* background-color: lightgreen; */
+    padding-left: 2vmax;
+    width: 40%;
+    justify-content: space-around;
+    /* overflow:hidden; */
+    align-items: center;
+    font-weight: 500;
+}
+
+@media (max-width: 600px) {
+  .nav-mid p:nth-child(4){
+    display:none;
+  }
+}
+
+.nav-mid p {
+    white-space: nowrap;
+}
+
+.nav-right{
+    font-size: 1.5vmax;
+    width: 15%;
+    /* background-color: lightcyan; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-left: auto;
+}
+
+.nav-mid p {
+    /* background-color: orange; */
+    width: 20%;
+    height: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 10px;
+    transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+.nav-mid p:hover{
+    border: 3px solid var(--primary-color);
+    cursor: pointer;
+}
+
+.nav-mid p:active {
+    background-color: var(--primary-color);
+    color: white;
+}
